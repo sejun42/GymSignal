@@ -1,0 +1,8 @@
+<svg width="160" height="160" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Creator avatar C">
+  <rect width="160" height="160" rx="80" fill="#f8fafc"/>
+  <circle cx="80" cy="80" r="70" fill="#18a058"/>
+  <circle cx="80" cy="61" r="29" fill="#fff7ed"/>
+  <path d="M30 138c8-34 31-51 50-51s42 17 50 51" fill="#f8fafc"/>
+  <path d="M54 42h52l10 20H44z" fill="#111827"/>
+  <text x="80" y="134" text-anchor="middle" font-size="22" font-weight="800" font-family="Arial, sans-serif" fill="#18181b">C</text>
+</svg>

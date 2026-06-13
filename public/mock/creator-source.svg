@@ -1,0 +1,7 @@
+<svg width="160" height="160" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tracked YouTube source avatar">
+  <rect width="160" height="160" rx="80" fill="#f8fafc"/>
+  <circle cx="80" cy="80" r="70" fill="#111827"/>
+  <path d="M45 48h70a12 12 0 0 1 12 12v40a12 12 0 0 1-12 12H45a12 12 0 0 1-12-12V60a12 12 0 0 1 12-12z" fill="#e5484d"/>
+  <path d="M73 66l26 14-26 14z" fill="#ffffff"/>
+  <text x="80" y="137" text-anchor="middle" font-size="18" font-weight="900" font-family="Arial, sans-serif" fill="#ffffff">SOURCE</text>
+</svg>

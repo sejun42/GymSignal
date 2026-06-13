@@ -1,0 +1,10 @@
+<svg width="960" height="540" viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Routine thumbnail">
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <rect x="0" y="358" width="960" height="182" fill="#164e63"/>
+  <rect x="170" y="118" width="620" height="62" rx="16" fill="#111827"/>
+  <rect x="170" y="210" width="480" height="62" rx="16" fill="#18a058"/>
+  <rect x="170" y="302" width="560" height="62" rx="16" fill="#e5484d"/>
+  <circle cx="746" cy="241" r="54" fill="#2563eb"/>
+  <text x="64" y="458" font-size="48" font-weight="900" font-family="Arial, sans-serif" fill="#ffffff">ROUTINE</text>
+  <text x="64" y="498" font-size="22" font-weight="700" font-family="Arial, sans-serif" fill="#cffafe">sets, order, back-off logic</text>
+</svg>

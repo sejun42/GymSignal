@@ -1,0 +1,9 @@
+<svg width="960" height="540" viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Leg training thumbnail">
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <rect x="0" y="360" width="960" height="180" fill="#111827"/>
+  <path d="M360 92h220l-70 170h150l-252 190 65-154H320z" fill="#18a058"/>
+  <path d="M255 120h450" stroke="#e5484d" stroke-width="18" stroke-linecap="round"/>
+  <path d="M230 310h500" stroke="#2563eb" stroke-width="22" stroke-linecap="round"/>
+  <text x="64" y="458" font-size="48" font-weight="900" font-family="Arial, sans-serif" fill="#ffffff">LEG SETUP</text>
+  <text x="64" y="498" font-size="22" font-weight="700" font-family="Arial, sans-serif" fill="#cbd5e1">stance, pelvis, machine path</text>
+</svg>
